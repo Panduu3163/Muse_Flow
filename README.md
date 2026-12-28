@@ -1,5 +1,5 @@
 <div align="center">
-<img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp" alt="MuseFlow app icon" width="112">
+<img src="docs/museflow-icon.png" alt="MuseFlow app icon" width="112">
 <h1>MuseFlow</h1>
 <p><strong>Your year in music. A new home. A new player.</strong></p>
 <p>An ad-free Android music player for streaming, downloads and the songs on your phone.</p>
